@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="only light">
 <meta name="description" content="Samskara Germany bilingual Munich guide">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="samskara_site_t_logo-100x100.png">
@@ -19,16 +19,8 @@
   --shadow:0 1px 2px rgba(16,24,40,.04),0 2px 8px rgba(16,24,40,.05);
   --radius:16px;--header:60px;--bottombar:64px;
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Malayalam","Helvetica Neue",Arial,sans-serif;
-  color:var(--text);background:var(--bg);
+  color-scheme:only light;color:var(--text);background:var(--bg);
   -webkit-text-size-adjust:100%;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --brand:#b3262c;--brand-hover:#c7343a;--brand-soft:#3a1b1c;--brand-text:#f08a8e;
-    --bg:#141414;--surface:#1e1e1f;--surface-2:#2a2a2b;--line:#2f2f31;
-    --text:#f3f4f6;--muted:#a1a1aa;
-    --shadow:0 1px 2px rgba(0,0,0,.4);
-  }
 }
 *{box-sizing:border-box}
 html{scroll-padding-top:calc(var(--header) + 64px)}
