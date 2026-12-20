@@ -83,7 +83,7 @@ h2{font-size:1.1rem;margin:0}
 .hero .accent{width:40px;height:4px;border-radius:4px;background:var(--gold);margin-bottom:16px}
 .hero .visit{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-weight:600;text-decoration:none}
 .hero .visit:hover{text-decoration:underline}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-top:24px}
 .tile{display:flex;gap:16px;align-items:flex-start;padding:20px;text-decoration:none;color:var(--text);transition:transform .15s,box-shadow .15s,border-color .15s}
 .tile:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--brand) 35%,var(--line))}
 .tile:active{transform:scale(.99)}
@@ -100,6 +100,7 @@ h2{font-size:1.1rem;margin:0}
 .soon .badge-ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--surface-2);color:var(--muted);flex:none}
 .soon p{margin:2px 0 0;color:var(--muted);font-size:.92rem}
 @media (max-width:520px){.sos{grid-template-columns:1fr}}
+@media (max-width:680px){.tiles{grid-template-columns:1fr}}
 
 /* Guide */
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 0 12px;margin:0 -20px;padding-left:20px;padding-right:20px;scroll-snap-type:x proximity}
