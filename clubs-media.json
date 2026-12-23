@@ -1,0 +1,34 @@
+{
+ "club-book": {
+  "url": "https://samskara-germany.de/book-club/",
+  "images": [
+   "https://samskara-germany.de/wp-content/uploads/2026/03/set-malayalam-novels-displayed-book-store-shelf-full-old-new-books-kochi-kerala-february-173030645.webp"
+  ]
+ },
+ "club-music": {
+  "url": "https://samskara-germany.de/music-club/",
+  "phone": "+49 1515 1842637",
+  "images": [
+   "https://samskara-germany.de/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-04-at-5.39.07-AM-1024x576.jpeg",
+   "https://samskara-germany.de/wp-content/uploads/2026/01/samskara_music_club-1024x728.jpg",
+   "https://samskara-germany.de/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-04-at-5.40.15-AM-1-770x1024.jpeg",
+   "https://samskara-germany.de/wp-content/uploads/2026/02/2026-02-24-09-51-47-fd26287f-a6ad-499f-a5dd-b42fa46f0a65.png",
+   "https://samskara-germany.de/wp-content/uploads/2026/02/PXL_20241214_145624496.MP_-1024x771.jpg"
+  ]
+ },
+ "club-photo": {
+  "url": "https://samskara-germany.de/photography-club/",
+  "images": [
+   "https://samskara-germany.de/wp-content/uploads/2026/03/WhatsApp-Image-2026-02-25-at-5.14.54-PM-1024x768.jpeg",
+   "https://samskara-germany.de/wp-content/uploads/2026/03/WhatsApp-Image-2026-02-25-at-5.14.53-PM-768x1024.jpeg",
+   "https://samskara-germany.de/wp-content/uploads/2026/03/WhatsApp-Image-2026-02-25-at-5.14.54-PM-1-768x1024.jpeg"
+  ]
+ },
+ "club-chenda": {
+  "url": "https://samskara-germany.de/",
+  "phone": "+49 1515 1842637",
+  "images": [
+   "https://samskara-germany.de/wp-content/uploads/2026/01/samskara_chenda_club-1024x728.jpg"
+  ]
+ }
+}

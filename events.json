@@ -1,0 +1,79 @@
+[
+ {
+  "id": "movies-starter-pack",
+  "start": "2026-10-18",
+  "time": "18:00–19:30",
+  "place": {
+   "en": "Online (Google Meet)",
+   "ml": "ഓൺലൈൻ (Google Meet)"
+  },
+  "title": {
+   "en": "Malayalam Movies: Starter Pack",
+   "ml": "മലയാളം സിനിമകൾ: സ്റ്റാർട്ടർ പാക്ക്"
+  },
+  "text": {
+   "en": "A short online discussion to put together a beginner-friendly list of Malayalam films.",
+   "ml": "തുടക്കക്കാർക്ക് അനുയോജ്യമായ മലയാളം സിനിമകളുടെ ഒരു പട്ടിക തയ്യാറാക്കാനുള്ള ചെറിയ ഓൺലൈൻ ചർച്ച."
+  },
+  "url": "https://samskara-germany.de/event/malayalam-movies-starter-pack/",
+  "club": "club-movie",
+  "img": "https://samskara-germany.de/wp-content/uploads/2026/10/846485798_18033831806889343_8908669972161818030_n.jpg"
+ },
+ {
+  "id": "science-camp",
+  "start": "2026-10-10",
+  "time": {
+   "en": "From 14:00",
+   "ml": "ഉച്ചയ്ക്ക് 2 മുതൽ"
+  },
+  "place": {
+   "en": "Munich",
+   "ml": "മ്യൂണിക്"
+  },
+  "title": {
+   "en": "Samskara Students Science Camp",
+   "ml": "സംസ്കാര വിദ്യാർത്ഥി സയൻസ് ക്യാമ്പ്"
+  },
+  "text": {
+   "en": "A science camp for school students. 26 children took part in hands-on experiments: a cabbage-juice litmus test, Archimedes' principle, a balloon rocket and a solar-system painting activity.",
+   "ml": "സ്കൂൾ വിദ്യാർത്ഥികൾക്കായുള്ള സയൻസ് ക്യാമ്പ്. 26 കുട്ടികൾ പങ്കെടുത്തു: കാബേജ് നീര് ഉപയോഗിച്ചുള്ള ലിറ്റ്മസ് പരീക്ഷണം, ആർക്കിമിഡീസ് തത്വം, ബലൂൺ റോക്കറ്റ്, സൗരയൂഥ ചിത്രരചന എന്നിവ ചെയ്തു."
+  },
+  "url": "https://samskara-germany.de/sciencecamp-2026/",
+  "img": "https://samskara-germany.de/wp-content/uploads/2026/10/PXL_20261010_134736056.TS-000-scaled.jpg"
+ },
+ {
+  "id": "ai-connect",
+  "start": "2026-09-17",
+  "end": "2026-10-15",
+  "time": {
+   "en": "Thursdays 20:00–21:00",
+   "ml": "വ്യാഴാഴ്ചകളിൽ രാത്രി 8–9"
+  },
+  "place": {
+   "en": "Online (Google Meet)",
+   "ml": "ഓൺലൈൻ (Google Meet)"
+  },
+  "title": {
+   "en": "Samskara AI Connect – Webinar Series",
+   "ml": "സംസ്കാര AI കണക്ട് – വെബിനാർ പരമ്പര"
+  },
+  "text": {
+   "en": "Five online sessions on the basics of AI and large language models, and their role in coding, society, politics and education. No technical background needed.",
+   "ml": "AI-യുടെയും ലാർജ് ലാംഗ്വേജ് മോഡലുകളുടെയും അടിസ്ഥാനങ്ങളും കോഡിംഗ്, സമൂഹം, രാഷ്ട്രീയം, വിദ്യാഭ്യാസം എന്നിവയിലെ അവയുടെ പങ്കും വിശദീകരിക്കുന്ന അഞ്ച് ഓൺലൈൻ സെഷനുകൾ. സാങ്കേതിക പശ്ചാത്തലം ആവശ്യമില്ല."
+  },
+  "url": "https://samskara-germany.de/event/samskara-ai-connect-webinar-series/"
+ },
+ {
+  "id": "launch",
+  "start": "2025-08-31",
+  "title": {
+   "en": "Launch of Samskara",
+   "ml": "സംസ്കാരയുടെ ഉദ്ഘാടനം"
+  },
+  "text": {
+   "en": "Samskara was launched. Shailaja Teacher spoke about why meaningful political work needs deep reading as well as activism.",
+   "ml": "സംസ്കാര ഉദ്ഘാടനം ചെയ്യപ്പെട്ടു. ദിശാബോധമുള്ള രാഷ്ട്രീയപ്രവർത്തനത്തിന് പ്രവർത്തനത്തോടൊപ്പം ആഴത്തിലുള്ള വായനയും വേണമെന്ന് ശൈലജ ടീച്ചർ പറഞ്ഞു."
+  },
+  "url": "https://samskara-germany.de/book-club/"
+ }
+]
