@@ -117,6 +117,14 @@ export function Guide({ hidden }: { hidden?: boolean }) {
     }
   };
 
+  // Switching state swaps the section set, the open cards and the order.
+  const pickState = (id: string) => {
+    if (id === sid) return;
+    setStateId(id);
+    setStoredOrder(readStoredOrder(id));
+    setOpen(new Set());
+  };
+
   return (
     <section className="page" id="guide" hidden={hidden}>
       <div className="wrap">
